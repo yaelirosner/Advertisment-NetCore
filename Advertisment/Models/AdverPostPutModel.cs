@@ -11,5 +11,6 @@ namespace Advertisment.Models
         public TimeOnly start { get; set; }
         public TimeOnly end { get; set; }
         public int sumLikes { get; set; }
+      
     }
 }

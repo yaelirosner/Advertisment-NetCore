@@ -64,7 +64,10 @@ namespace Advertisment.Data.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("id"));
 
-                    b.Property<int>("Routeid")
+                    b.Property<int?>("Routeid")
+                        .HasColumnType("int");
+
+                    b.Property<int>("UserId")
                         .HasColumnType("int");
 
                     b.Property<string>("email")
@@ -81,6 +84,8 @@ namespace Advertisment.Data.Migrations
                     b.HasKey("id");
 
                     b.HasIndex("Routeid");
+
+                    b.HasIndex("UserId");
 
                     b.ToTable("advertisers");
                 });
@@ -105,6 +110,30 @@ namespace Advertisment.Data.Migrations
                     b.ToTable("routes");
                 });
 
+            modelBuilder.Entity("Advertisment.Core.Entities.User", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Password")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("Role")
+                        .HasColumnType("int");
+
+                    b.Property<string>("UserName")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("User");
+                });
+
             modelBuilder.Entity("Advertisment.Core.Entities.Adver", b =>
                 {
                     b.HasOne("Advertisment.Core.Entities.Advertiser", "Advertiser")
@@ -120,11 +149,17 @@ namespace Advertisment.Data.Migrations
                 {
                     b.HasOne("Advertisment.Core.Entities.Route", "Route")
                         .WithMany()
-                        .HasForeignKey("Routeid")
+                        .HasForeignKey("Routeid");
+
+                    b.HasOne("Advertisment.Core.Entities.User", "user")
+                        .WithMany()
+                        .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
                     b.Navigation("Route");
+
+                    b.Navigation("user");
                 });
 #pragma warning restore 612, 618
         }

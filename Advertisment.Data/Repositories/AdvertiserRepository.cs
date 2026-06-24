@@ -23,7 +23,7 @@ namespace Advertisment.Data.Repositories
         }
         public async Task<Advertiser> GetByIdAsync(int id)
         {
-            return await _context.advertisers.FirstAsync(a => a.id == id);
+            return await _context.advertisers.FirstOrDefaultAsync(a => a.id == id);
         }
         public async Task<Advertiser> AddAdverAsync(Advertiser advertiser)
         {
@@ -31,11 +31,17 @@ namespace Advertisment.Data.Repositories
             await SaveAsync();
             return advertiser;
         }
+       
+        public async Task<Advertiser> GetByUserIdAsync(int userId)
+        {
+            // מחפש מפרסם שה-UserId שלו תואם לזה שהגיע מהטוקן
+            return await _context.advertisers.FirstOrDefaultAsync(a => a.UserId == userId);
+        }
 
         public async Task<Advertiser> UpdateAdvertiserAsync(int id, Advertiser advertiser)
         {
             var a = await GetByIdAsync(id);
-            a.id = advertiser.id;
+            //a.id = advertiser.id;
             a.email = advertiser.email;
             a.sumGeneralLikes = advertiser.sumGeneralLikes;
             a.name = advertiser.name;

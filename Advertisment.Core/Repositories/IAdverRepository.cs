@@ -14,6 +14,7 @@ namespace Advertisment.Core.Repositories
         public Task<Adver> AddAdverAsync(Adver adver);
         public Task<int> GetByIndexAsync(int index);
         public Task<Adver> UpdateAdverAsync(int id,Adver adver);
+
         public Task SaveAsync();
     }
 }

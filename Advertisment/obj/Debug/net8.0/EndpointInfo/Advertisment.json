@@ -18,7 +18,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Advertiser"
+                    "$ref": "#/components/schemas/AdvertiserDTO"
                   }
                 }
               },
@@ -26,7 +26,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Advertiser"
+                    "$ref": "#/components/schemas/AdvertiserDTO"
                   }
                 }
               },
@@ -34,7 +34,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Advertiser"
+                    "$ref": "#/components/schemas/AdvertiserDTO"
                   }
                 }
               }
@@ -50,17 +50,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Advertiser"
+                "$ref": "#/components/schemas/AdvertiserPostPutModel"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Advertiser"
+                "$ref": "#/components/schemas/AdvertiserPostPutModel"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Advertiser"
+                "$ref": "#/components/schemas/AdvertiserPostPutModel"
               }
             }
           }
@@ -113,17 +113,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Advertiser"
+                "$ref": "#/components/schemas/AdvertiserPostPutModel"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Advertiser"
+                "$ref": "#/components/schemas/AdvertiserPostPutModel"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Advertiser"
+                "$ref": "#/components/schemas/AdvertiserPostPutModel"
               }
             }
           }
@@ -169,7 +169,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Adver"
+                    "$ref": "#/components/schemas/AdverDTO"
                   }
                 }
               },
@@ -177,7 +177,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Adver"
+                    "$ref": "#/components/schemas/AdverDTO"
                   }
                 }
               },
@@ -185,7 +185,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Adver"
+                    "$ref": "#/components/schemas/AdverDTO"
                   }
                 }
               }
@@ -201,17 +201,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Adver"
+                "$ref": "#/components/schemas/AdverPostPutModel"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Adver"
+                "$ref": "#/components/schemas/AdverPostPutModel"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Adver"
+                "$ref": "#/components/schemas/AdverPostPutModel"
               }
             }
           }
@@ -264,17 +264,48 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Adver"
+                "$ref": "#/components/schemas/AdverPostPutModel"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Adver"
+                "$ref": "#/components/schemas/AdverPostPutModel"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Adver"
+                "$ref": "#/components/schemas/AdverPostPutModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Auth": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginModel"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginModel"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginModel"
               }
             }
           }
@@ -299,7 +330,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Route"
+                    "$ref": "#/components/schemas/RouteDTO"
                   }
                 }
               },
@@ -307,7 +338,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Route"
+                    "$ref": "#/components/schemas/RouteDTO"
                   }
                 }
               },
@@ -315,7 +346,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Route"
+                    "$ref": "#/components/schemas/RouteDTO"
                   }
                 }
               }
@@ -331,17 +362,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Route"
+                "$ref": "#/components/schemas/RoutePostPutModel"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Route"
+                "$ref": "#/components/schemas/RoutePostPutModel"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Route"
+                "$ref": "#/components/schemas/RoutePostPutModel"
               }
             }
           }
@@ -394,17 +425,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Route"
+                "$ref": "#/components/schemas/RoutePostPutModel"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Route"
+                "$ref": "#/components/schemas/RoutePostPutModel"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Route"
+                "$ref": "#/components/schemas/RoutePostPutModel"
               }
             }
           }
@@ -440,7 +471,7 @@
   },
   "components": {
     "schemas": {
-      "Adver": {
+      "AdverDTO": {
         "type": "object",
         "properties": {
           "id": {
@@ -450,10 +481,6 @@
           "desc": {
             "type": "string",
             "nullable": true
-          },
-          "codeAdvertiser": {
-            "type": "integer",
-            "format": "int32"
           },
           "date": {
             "$ref": "#/components/schemas/DateOnly"
@@ -471,7 +498,34 @@
         },
         "additionalProperties": false
       },
-      "Advertiser": {
+      "AdverPostPutModel": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "desc": {
+            "type": "string",
+            "nullable": true
+          },
+          "date": {
+            "$ref": "#/components/schemas/DateOnly"
+          },
+          "start": {
+            "$ref": "#/components/schemas/TimeOnly"
+          },
+          "end": {
+            "$ref": "#/components/schemas/TimeOnly"
+          },
+          "sumLikes": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "AdvertiserDTO": {
         "type": "object",
         "properties": {
           "id": {
@@ -486,13 +540,39 @@
             "type": "string",
             "nullable": true
           },
-          "codeRoute": {
+          "sumGeneralLikes": {
             "type": "integer",
             "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "AdvertiserPostPutModel": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
           },
           "sumGeneralLikes": {
             "type": "integer",
             "format": "int32"
+          },
+          "userName": {
+            "type": "string",
+            "nullable": true
+          },
+          "password": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -541,7 +621,39 @@
         "type": "integer",
         "format": "int32"
       },
-      "Route": {
+      "LoginModel": {
+        "type": "object",
+        "properties": {
+          "userName": {
+            "type": "string",
+            "nullable": true
+          },
+          "password": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RouteDTO": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "price": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "RoutePostPutModel": {
         "type": "object",
         "properties": {
           "id": {
@@ -598,6 +710,19 @@
         },
         "additionalProperties": false
       }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "Bearer Authentication with JWT Token",
+        "scheme": "Bearer",
+        "bearerFormat": "JWT"
+      }
     }
-  }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
 }

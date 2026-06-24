@@ -339,3 +339,188 @@ T:\Group B\NetCore\הילה אריה\‏‏תיקיה חדשה\Advertisment-Proj
 T:\Group B\NetCore\הילה אריה\‏‏תיקיה חדשה\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.pdb
 T:\Group B\NetCore\הילה אריה\‏‏תיקיה חדשה\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.genruntimeconfig.cache
 T:\Group B\NetCore\הילה אריה\‏‏תיקיה חדשה\Advertisment-Project\Advertisment\obj\Debug\net8.0\ref\Advertisment.dll
+T:\Group B\NetCore\הילה אריה\‏‏תיקיה חדשה\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\appsettings.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.staticwebassets.endpoints.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.exe
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.deps.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.runtimeconfig.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\AutoMapper.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.Core.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.Data.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.Service.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.Core.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.Data.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.Service.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.csproj.AssemblyReference.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.AssemblyInfo.cs
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.sourcelink.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\scopedcss\bundle\Advertisment.styles.css
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets\msbuild.Advertisment.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets\msbuild.Advertisment.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets\msbuild.build.Advertisment.props
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Advertisment.props
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Advertisment.props
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertis.2EB8D6B4.Up2Date
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\refint\Advertisment.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.genruntimeconfig.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment\obj\Debug\net8.0\ref\Advertisment.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\appsettings.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.staticwebassets.endpoints.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.exe
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.deps.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.runtimeconfig.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\AutoMapper.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.Core.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.Data.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.Service.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.Core.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.Data.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\bin\Debug\net8.0\Advertisment.Service.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.csproj.AssemblyReference.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.AssemblyInfo.cs
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.sourcelink.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\scopedcss\bundle\Advertisment.styles.css
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets\msbuild.Advertisment.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets\msbuild.Advertisment.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets\msbuild.build.Advertisment.props
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Advertisment.props
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Advertisment.props
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertis.2EB8D6B4.Up2Date
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\refint\Advertisment.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\Advertisment.genruntimeconfig.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment\obj\Debug\net8.0\ref\Advertisment.dll

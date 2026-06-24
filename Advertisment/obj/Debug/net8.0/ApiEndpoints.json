@@ -9,7 +9,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[Advertisment.Entities.Advertiser, Advertisment, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.List\u00601[[Advertisment.Core.DTOs.AdvertiserDTO, Advertisment.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -29,7 +29,7 @@
     "Parameters": [
       {
         "Name": "newAdvertiser",
-        "Type": "Advertisment.Entities.Advertiser",
+        "Type": "Advertisment.Models.AdvertiserPostPutModel",
         "IsRequired": true
       }
     ],
@@ -66,7 +66,7 @@
       },
       {
         "Name": "updateAdvertiser",
-        "Type": "Advertisment.Entities.Advertiser",
+        "Type": "Advertisment.Models.AdvertiserPostPutModel",
         "IsRequired": true
       }
     ],
@@ -98,7 +98,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[Advertisment.Entities.Adver, Advertisment, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.List\u00601[[Advertisment.Core.DTOs.AdverDTO, Advertisment.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -118,7 +118,7 @@
     "Parameters": [
       {
         "Name": "newAdver",
-        "Type": "Advertisment.Entities.Adver",
+        "Type": "Advertisment.Models.AdverPostPutModel",
         "IsRequired": true
       }
     ],
@@ -155,7 +155,23 @@
       },
       {
         "Name": "updateAdver",
-        "Type": "Advertisment.Entities.Adver",
+        "Type": "Advertisment.Models.AdverPostPutModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Advertisment.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loginModel",
+        "Type": "Advertisment.Models.LoginModel",
         "IsRequired": true
       }
     ],
@@ -171,7 +187,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[Advertisment.Entities.Route, Advertisment, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.List\u00601[[Advertisment.Core.DTOs.RouteDTO, Advertisment.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -191,7 +207,7 @@
     "Parameters": [
       {
         "Name": "newRoute",
-        "Type": "Advertisment.Entities.Route",
+        "Type": "Advertisment.Models.RoutePostPutModel",
         "IsRequired": true
       }
     ],
@@ -228,7 +244,7 @@
       },
       {
         "Name": "updateRoute",
-        "Type": "Advertisment.Entities.Route",
+        "Type": "Advertisment.Models.RoutePostPutModel",
         "IsRequired": true
       }
     ],

@@ -24,7 +24,7 @@ namespace Advertisment.Data.Repositories
 
         public async Task<Adver> GetByIdAsync(int id)
         {
-            return await _context.advers.FirstAsync(a => a.id == id);
+            return await _context.advers.FirstOrDefaultAsync(a => a.id == id);
         }
         public async Task<Adver> AddAdverAsync(Adver adver)
         {
@@ -39,14 +39,25 @@ namespace Advertisment.Data.Repositories
         }
 
 
-        public async Task<Adver> UpdateAdverAsync(int id,Adver adver)
+        public async Task<Adver> UpdateAdverAsync(int id, Adver adver)
         {
-            var a= await GetByIdAsync (id);
-            a.id = adver.id;
-            a.date=adver.date;
-            a.start=adver.start;
-            a.end=adver.end;
-            a.desc=adver.desc;
+            // 1. שליפת האובייקט הקיים מהדאטה-בייס (כדי להבטיח שהוא תחת מעקב של ה-Context)
+            var a = await GetByIdAsync(id);
+
+            if (a == null)
+            {
+                return null; // או לזרוק שגיאה
+            }
+
+            // 2. עדכון השדות ידנית
+            a.desc = adver.desc;
+            a.date = adver.date;
+            a.start = adver.start;
+            a.end = adver.end;
+            a.sumLikes = adver.sumLikes;
+            // אם יש עוד שדות, תוסיף אותם כאן
+
+            // 3. שמירה
             await SaveAsync();
             return a;
         }

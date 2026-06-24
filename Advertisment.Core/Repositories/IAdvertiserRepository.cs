@@ -15,6 +15,7 @@ namespace Advertisment.Core.Repositories
         public Task<Advertiser> AddAdverAsync(Advertiser advertiser);
         public Task<Advertiser> UpdateAdvertiserAsync(int id,Advertiser advertiser);
         public Task<Advertiser> DeleteAdvertiser(Advertiser advertiser);
+        public Task<Advertiser> GetByUserIdAsync(int userId); // הוסף שורה זו
         public Task SaveAsync();
 
     }

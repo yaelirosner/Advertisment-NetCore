@@ -25,18 +25,18 @@ namespace Advertisment.Service
         {
             return await _adverRepository.GetByIdAsync(id);
         }
-        public async Task AddAdverAsync(Adver adver)
+        public async Task<Adver> AddAdverAsync(Adver adver)
         {
-            await _adverRepository.AddAdverAsync(adver);
-            await _adverRepository.SaveAsync();
-
-
-        }
-        public async Task<Adver> UpdateAdverAsync(int id,Adver adver)
-        {
-            await _adverRepository.UpdateAdverAsync(id, adver);
-            await _adverRepository.SaveAsync();
+            // ה-Repository כבר קורא ל-SaveAsync, אין צורך כאן
+             await _adverRepository.AddAdverAsync(adver);
             return adver;
         }
+        public async Task<Adver> UpdateAdverAsync(int id, Adver adver)
+        {
+            // ה-Repository כבר קורא ל-SaveAsync
+             await _adverRepository.UpdateAdverAsync(id, adver);
+            return adver;
+        }
+       
     }
 }

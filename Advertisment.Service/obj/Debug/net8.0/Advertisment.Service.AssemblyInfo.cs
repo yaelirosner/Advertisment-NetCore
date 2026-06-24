@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Advertisment.Service")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5e20912a1eef3fac3dddca4ac2501965e9f40f4b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2673f58b9580aadf3a915fb9f6059c5c7b9bf449")]
 [assembly: System.Reflection.AssemblyProductAttribute("Advertisment.Service")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Advertisment.Service")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

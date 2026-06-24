@@ -12,6 +12,7 @@ namespace Advertisment.Core.Services
     {
         public Task<List<Advertiser>> GetAllAsync();
         public Task<Advertiser> GetByIdAsync(int id);
+        public Task<Advertiser> GetByUserIdAsync(int userId); // הוסף שורה זו
         public Task<Advertiser> AddAdverAsync(Advertiser advertiser);
         public Task<Advertiser> UpdateAdvertiserAsync(int id,Advertiser advertiser);
         public Task<Advertiser> DeleteAdvertiserAsync(Advertiser advertiser);

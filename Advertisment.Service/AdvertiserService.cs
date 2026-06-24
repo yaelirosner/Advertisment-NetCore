@@ -28,6 +28,10 @@ namespace Advertisment.Service
             return await _advertiserRepository.GetByIdAsync(id);
         }
 
+        public async Task<Advertiser> GetByUserIdAsync(int userId)
+        {
+            return await _advertiserRepository.GetByUserIdAsync(userId);
+        }
         public async Task<Advertiser> AddAdverAsync(Advertiser advertiser)
         {
             await _advertiserRepository.AddAdverAsync(advertiser);
@@ -41,7 +45,7 @@ namespace Advertisment.Service
 
         public async Task<Advertiser> DeleteAdvertiserAsync(Advertiser advertiser)
         {
-             _advertiserRepository.DeleteAdvertiser(advertiser);
+             await _advertiserRepository.DeleteAdvertiser(advertiser);
 
             return advertiser;
         }

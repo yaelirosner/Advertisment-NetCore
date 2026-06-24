@@ -11,8 +11,8 @@ namespace Advertisment.Core.Services
     {
         public Task<List<Adver>> GetAdversAsync();
         public Task<Adver> GetAdverByIdAsync(int id);
-        public Task AddAdverAsync(Adver adver);
+        public Task<Adver> AddAdverAsync(Adver adver);
         public Task<Adver> UpdateAdverAsync(int id, Adver adver);
-
+        
     }
 }

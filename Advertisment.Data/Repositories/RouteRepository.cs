@@ -22,7 +22,7 @@ namespace Advertisment.Data.Repositories
         }
         public async Task<Route> GetByIdAsync(int id)
         {
-            return await _context.routes.FirstAsync(a => a.id == id);
+            return await _context.routes.FirstOrDefaultAsync(a => a.id == id);
         }
         public async Task<Route> AddRouteAsync(Route route)
         {

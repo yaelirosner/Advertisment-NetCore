@@ -1,11 +1,12 @@
 {
   "Version": 1,
-  "Hash": "fFBcfYgSCb8f7fCZV7v4YdYfBAP+HwQ3PCuf4VkE+DQ=",
+  "Hash": "mo3Sds2rI39uoMtoRu+0fVyvC+Y7mCZMUIxzGCToVkg=",
   "Source": "Advertisment",
   "BasePath": "_content/Advertisment",
   "Mode": "Default",
   "ManifestType": "Build",
   "ReferencedProjectsConfiguration": [],
   "DiscoveryPatterns": [],
-  "Assets": []
+  "Assets": [],
+  "Endpoints": []
 }

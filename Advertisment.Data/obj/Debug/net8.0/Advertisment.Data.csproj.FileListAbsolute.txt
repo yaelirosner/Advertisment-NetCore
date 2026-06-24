@@ -33,3 +33,39 @@ T:\Group B\NetCore\הילה אריה\‏‏תיקיה חדשה\Advertisment-Proj
 T:\Group B\NetCore\הילה אריה\‏‏תיקיה חדשה\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.pdb
 T:\Group B\NetCore\הילה אריה\‏‏תיקיה חדשה\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.genruntimeconfig.cache
 T:\Group B\NetCore\הילה אריה\‏‏תיקיה חדשה\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\ref\Advertisment.Data.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\bin\Debug\net8.0\Advertisment.Data.deps.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\bin\Debug\net8.0\Advertisment.Data.runtimeconfig.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\bin\Debug\net8.0\Advertisment.Data.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\bin\Debug\net8.0\Advertisment.Data.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\bin\Debug\net8.0\Advertisment.Core.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\bin\Debug\net8.0\Advertisment.Core.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.csproj.AssemblyReference.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.AssemblyInfo.cs
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.sourcelink.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertis.928647D6.Up2Date
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\refint\Advertisment.Data.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.genruntimeconfig.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\פרויקט מעודכן\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\ref\Advertisment.Data.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\bin\Debug\net8.0\Advertisment.Data.deps.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\bin\Debug\net8.0\Advertisment.Data.runtimeconfig.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\bin\Debug\net8.0\Advertisment.Data.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\bin\Debug\net8.0\Advertisment.Data.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\bin\Debug\net8.0\Advertisment.Core.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\bin\Debug\net8.0\Advertisment.Core.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.csproj.AssemblyReference.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.AssemblyInfo.cs
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.sourcelink.json
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertis.928647D6.Up2Date
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\refint\Advertisment.Data.dll
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.pdb
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\Advertisment.Data.genruntimeconfig.cache
+C:\Users\admin\Desktop\תיכנות\כיתה יד\NetCore\Advertisment-Project\Advertisment.Data\obj\Debug\net8.0\ref\Advertisment.Data.dll
